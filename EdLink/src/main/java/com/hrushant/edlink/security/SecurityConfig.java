@@ -33,6 +33,7 @@ public class SecurityConfig {
                         .requestMatchers("/api/teacher/materials/**").hasRole("TEACHER")
                         .requestMatchers("/api/student/materials/**").hasRole("STUDENT")
                         .requestMatchers("/api/student/materials/download/**").hasRole("STUDENT")
+                        .requestMatchers("/api/admin/dashboard/**").hasRole("ADMIN")
 
                         .anyRequest().authenticated()
                 )
